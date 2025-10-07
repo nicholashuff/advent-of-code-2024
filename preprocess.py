@@ -21,4 +21,3 @@ def getSortedLists(num_list):
 def getLinesAsList(num_list):
     lines = parseString(num_list)
     return list(map(lambda e: [int(s) for s in e.split()], lines))
-    
